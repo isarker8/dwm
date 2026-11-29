@@ -8,7 +8,7 @@ static       int showbar            = 1;        /* 0 means no bar */
 static       int topbar             = 1;        /* 0 means bottom bar */
 static const int vertpad            = 10;       /* vertical padding of bar */
 static const int sidepad            = 10;       /* horizontal padding of bar */
-static const char *fonts[]          = { "Iosevka Nerd Font Propo:size=13", "Noto Kufi Arabic:size=13:style=Bold" };
+static const char *fonts[]          = { "Iosevka Nerd Font Propo:size=13", "Cairo:size=13:style=Bold" };
 
 /* default colors used if xrdb is not loaded */
 static char normbgcolor[]           = "#2e3440";
@@ -129,6 +129,7 @@ static const Key keys[] = {
     { MODKEY|ShiftMask,             XK_BackSpace, spawn,       SHCMD("toggle-layout") },    
     { MODKEY|ShiftMask,             XK_b,      spawn,          SHCMD("bmks") },    
     { MODKEY|ControlMask|ShiftMask, XK_b,      spawn,          SHCMD("bmks add") },
+    { MODKEY,                       XK_p,      spawn,          SHCMD("pass-rofi") },    
     { MODKEY|ShiftMask,             XK_e,      spawn,          {.v = (const char*[]){ "thunar", NULL } } },
 
 };
