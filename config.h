@@ -121,7 +121,7 @@ static const Key keys[] = {
     { MODKEY,                       XK_w,      spawn,          {.v = (const char*[]){ BROWSER, NULL } } },
     { MODKEY|ShiftMask,		        XK_w,      spawn,          {.v = (const char*[]){ "wallpapermenu", NULL } } }, 
     { MODKEY|ShiftMask,             XK_l,      spawn,          SHCMD("powermenu") }, 
-    { MODKEY|ShiftMask,             XK_s,      spawn,          SHCMD("screenshot") },
+    { MODKEY|ShiftMask,             XK_s,      spawn,          SHCMD("xscreenshot") },
     { MODKEY|ShiftMask,             XK_a,      spawn,          SHCMD("audio") },
     { MODKEY|ShiftMask,             XK_comma,  spawn,          SHCMD("wifi -r") },
     { MODKEY|ShiftMask,             XK_period, spawn,          SHCMD("bluetooth -r") },
